@@ -1,0 +1,63 @@
+ /* Body & common */
+body {
+  background-color: #f5f8fc; /* light blue-ish for bg contrast */
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 450px; /* slightly wider card */
+  padding: 40px; /* slightly more padding */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2); /* stronger shadow */
+  border-radius: 15px;
+  background-color: #ffffff; /* white card to contrast bg */
+  text-align: center;
+}
+
+.auth-container h3 {
+  margin-bottom: 20px;
+  color: #0057a8; /* Saylani blue */
+}
+
+.form-control {
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.btn-primary {
+  background-color: #66b032; /* Saylani green */
+  border: none;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.btn-secondary {
+  background-color: #0057a8;
+  border: none;
+  border-radius: 6px;
+  width: 100%;
+}
+
+/* Logo adjustments */
+.logo {
+  max-width: 150px; /* smaller logo */
+  height: auto;
+  margin-bottom: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .auth-container {
+    padding: 25px;
+    margin: 10px;
+  }
+  .logo {
+    max-width: 120px;
+  }
+}
